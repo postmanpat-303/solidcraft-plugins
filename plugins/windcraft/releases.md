@@ -6,6 +6,25 @@ Choose the current plugin ZIP on the main page for a new installation. Each vers
 
 ## Main plugin, Studio and assembly files
 
+### [v2.4.2](https://github.com/postmanpat-303/windcraft-plugin/releases/tag/v2.4.2)
+
+- [full-assembly.mp4](https://github.com/postmanpat-303/windcraft-plugin/releases/download/v2.4.2/full-assembly.mp4) · 32.0 MiB
+- [printed-608-shaft-test-u1.3mf](https://github.com/postmanpat-303/windcraft-plugin/releases/download/v2.4.2/printed-608-shaft-test-u1.3mf) · 22 KiB
+- [printed-608-shaft-u1.3mf](https://github.com/postmanpat-303/windcraft-plugin/releases/download/v2.4.2/printed-608-shaft-u1.3mf) · 456 KiB
+- [printed-608-shaft.mp4](https://github.com/postmanpat-303/windcraft-plugin/releases/download/v2.4.2/printed-608-shaft.mp4) · 20.9 MiB
+- [printed-axle-fit-check-u1.3mf](https://github.com/postmanpat-303/windcraft-plugin/releases/download/v2.4.2/printed-axle-fit-check-u1.3mf) · 53 KiB
+- [printed-axle-u1.3mf](https://github.com/postmanpat-303/windcraft-plugin/releases/download/v2.4.2/printed-axle-u1.3mf) · 423 KiB
+- [printed-axle.mp4](https://github.com/postmanpat-303/windcraft-plugin/releases/download/v2.4.2/printed-axle.mp4) · 19.0 MiB
+- [SHA256SUMS.txt](https://github.com/postmanpat-303/windcraft-plugin/releases/download/v2.4.2/SHA256SUMS.txt) · 1 KiB
+- [steel-bolt-u1.3mf](https://github.com/postmanpat-303/windcraft-plugin/releases/download/v2.4.2/steel-bolt-u1.3mf) · 446 KiB
+- [steel-bolt.mp4](https://github.com/postmanpat-303/windcraft-plugin/releases/download/v2.4.2/steel-bolt.mp4) · 22.8 MiB
+- [tail-and-pole.mp4](https://github.com/postmanpat-303/windcraft-plugin/releases/download/v2.4.2/tail-and-pole.mp4) · 13.0 MiB
+- [Third-party-notices.txt](https://github.com/postmanpat-303/windcraft-plugin/releases/download/v2.4.2/Third-party-notices.txt) · 34 KiB
+- [windcraft-2.4.2.zip](https://github.com/postmanpat-303/windcraft-plugin/releases/download/v2.4.2/windcraft-2.4.2.zip) · 1.5 MiB
+- [WindCraft-Assembly.html](https://github.com/postmanpat-303/windcraft-plugin/releases/download/v2.4.2/WindCraft-Assembly.html) · 1.3 MiB
+- [WindCraft-Studio.html](https://github.com/postmanpat-303/windcraft-plugin/releases/download/v2.4.2/WindCraft-Studio.html) · 1.3 MiB
+- [WindCraft-Sunflower-checklist.pdf](https://github.com/postmanpat-303/windcraft-plugin/releases/download/v2.4.2/WindCraft-Sunflower-checklist.pdf) · 616 KiB
+
 ### [v2.4.1](https://github.com/postmanpat-303/windcraft-plugin/releases/tag/v2.4.1)
 
 - [full-assembly.mp4](https://github.com/postmanpat-303/windcraft-plugin/releases/download/v2.4.1/full-assembly.mp4) · 32.0 MiB
@@ -26,6 +45,12 @@ Choose the current plugin ZIP on the main page for a new installation. Each vers
 - [WindCraft-Sunflower-checklist.pdf](https://github.com/postmanpat-303/windcraft-plugin/releases/download/v2.4.1/WindCraft-Sunflower-checklist.pdf) · 616 KiB
 
 ## Complete kit and optional Save As plugin
+
+### [kit-2.4.2](https://github.com/postmanpat-303/windcraft-plugin/releases/tag/kit-2.4.2)
+
+- [SHA256SUMS.txt](https://github.com/postmanpat-303/windcraft-plugin/releases/download/kit-2.4.2/SHA256SUMS.txt) · 1 KiB
+- [WindCraft-Complete-Kit-2.4.2.zip](https://github.com/postmanpat-303/windcraft-plugin/releases/download/kit-2.4.2/WindCraft-Complete-Kit-2.4.2.zip) · 205.0 MiB
+- [WindCraft-Save-As-2.4.2.zip](https://github.com/postmanpat-303/windcraft-plugin/releases/download/kit-2.4.2/WindCraft-Save-As-2.4.2.zip) · 237 KiB
 
 ### [kit-2.4.1](https://github.com/postmanpat-303/windcraft-plugin/releases/tag/kit-2.4.1)
 
