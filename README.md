@@ -8,7 +8,7 @@ A collection of tools by Del (postmanpat) for designing things to 3D print. Choo
 | **Kinetic art & garden** | **Signs & lettering** |
 | Pair two counter-rotating rotors, fit a pole and export the print plates. | Turn lettering into signs, keyrings, plant labels and stamps with editable colours and fixings. |
 | **[Plugin 2.4.1](https://github.com/postmanpat-303/windcraft-plugin/releases/download/v2.4.1/windcraft-2.4.1.zip)** · SolidCraft 0.78+ | **[Plugin 0.5.14](https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v0.5.14/sign-maker-0.5.14.zip)** · SolidCraft 0.74+ |
-| [Download Studio](https://github.com/postmanpat-303/windcraft-plugin/releases/download/v2.4.1/WindCraft-Studio.html) · [Assembly guide](https://github.com/postmanpat-303/windcraft-plugin/blob/v2.4.1/ASSEMBLY.md) | [Workshop](https://workshop.solidcraft.io/plugin/mrgreen/sign-maker) · [Examples](https://github.com/postmanpat-303/SignMaker-for-SolidCraft#readme) · [Guide](https://github.com/postmanpat-303/SignMaker-for-SolidCraft/blob/main/plugin/README.md) |
+| [Workshop](https://workshop.solidcraft.io/plugin/mrgreen/windcraft) · [Download Studio](https://github.com/postmanpat-303/windcraft-plugin/releases/download/v2.4.1/WindCraft-Studio.html) · [Assembly guide](https://github.com/postmanpat-303/windcraft-plugin/blob/v2.4.1/ASSEMBLY.md) | [Workshop](https://workshop.solidcraft.io/plugin/mrgreen/sign-maker) · [Examples](https://github.com/postmanpat-303/SignMaker-for-SolidCraft#readme) · [Guide](https://github.com/postmanpat-303/SignMaker-for-SolidCraft/blob/main/plugin/README.md) |
 
 *Both covers are AI illustrations. Open each project to see the actual models or interface.*
 

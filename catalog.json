@@ -37,7 +37,7 @@
       "release": "https://github.com/postmanpat-303/windcraft-plugin/releases/tag/v2.4.1",
       "package": "https://github.com/postmanpat-303/windcraft-plugin/releases/download/v2.4.1/windcraft-2.4.1.zip",
       "sha256": "e92bee6abed9138e4de975677bfb45f4f9bb659a29599def9405761d8f60d8e6",
-      "workshop": null,
+      "workshop": "https://workshop.solidcraft.io/plugin/mrgreen/windcraft",
       "studio_download": "https://github.com/postmanpat-303/windcraft-plugin/releases/download/v2.4.1/WindCraft-Studio.html",
       "complete_kit": "https://github.com/postmanpat-303/windcraft-plugin/releases/download/kit-2.4.1/WindCraft-Complete-Kit-2.4.1.zip",
       "optional_exporter": "https://github.com/postmanpat-303/windcraft-plugin/releases/download/kit-2.4.1/WindCraft-Save-As-2.4.1.zip",

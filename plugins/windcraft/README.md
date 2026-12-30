@@ -2,7 +2,7 @@
 
 [All plugins](../../README.md) · Kinetic art & garden · Generators · SolidCraft 0.78+
 
-**[Download the plugin · v2.4.1](https://github.com/postmanpat-303/windcraft-plugin/releases/download/v2.4.1/windcraft-2.4.1.zip)** · [Download Studio](https://github.com/postmanpat-303/windcraft-plugin/releases/download/v2.4.1/WindCraft-Studio.html) · [Complete kit](https://github.com/postmanpat-303/windcraft-plugin/releases/download/kit-2.4.1/WindCraft-Complete-Kit-2.4.1.zip) · [All files](releases.md)
+**[Download the plugin · v2.4.1](https://github.com/postmanpat-303/windcraft-plugin/releases/download/v2.4.1/windcraft-2.4.1.zip)** · [Workshop](https://workshop.solidcraft.io/plugin/mrgreen/windcraft) · [Download Studio](https://github.com/postmanpat-303/windcraft-plugin/releases/download/v2.4.1/WindCraft-Studio.html) · [Complete kit](https://github.com/postmanpat-303/windcraft-plugin/releases/download/kit-2.4.1/WindCraft-Complete-Kit-2.4.1.zip) · [All files](releases.md)
 
 | Sun garden | Loop dance | Double rose |
 | --- | --- | --- |
@@ -19,11 +19,13 @@
 | Use another slicer | The plugin has Bambu Lab, Creality, Anycubic, OrcaSlicer and Other options. Select your printer and material in the slicer. Studio also exports separate STLs and plates. |
 | Take everything offline | Extract the [complete kit](https://github.com/postmanpat-303/windcraft-plugin/releases/download/kit-2.4.1/WindCraft-Complete-Kit-2.4.1.zip) and open **Start here.html**. It includes a 3D assembly guide, printable checklist, captioned videos, examples and Studio. |
 
+**Working with a custom bracket?** Build the bracket first so WindCraft can add its mesh parts at the end of the timeline. You can update the recipe in place while those parts remain intact and last. If later features depend on them, use the recipe from **WindCraft report** in a new design. Export custom parts separately.
+
 ## Build the double sunflower
 
-1. In SolidCraft, go to **Preferences → Plugins → Install from URL** and paste `postmanpat-303/windcraft-plugin`. Review the permissions and select a dedicated output folder for quick saves. The plugin has no network access.
+1. Choose **Open in SolidCraft** on [Workshop](https://workshop.solidcraft.io/plugin/mrgreen/windcraft), or go to **Preferences → Plugins → Install from URL** and paste `postmanpat-303/windcraft-plugin`. Review the permissions and select a dedicated output folder for quick saves. The plugin has no network access.
 2. Open **Model → WindCraft** and start with **Sun garden**. The plain hubs, sleeves, axle and key are printable. The pole version needs a round pole. Measure its outside diameter and enter a value from 12 to 32 mm.
-3. Choose **Build or update → Export plates**. Start with the fit samples. Keep supports and rotor brims off. If the petal tips lift, try a 2 mm outer brim. Check the preview and bed clearance before printing.
+3. Choose **Build or update**, then **Model → Export plates**. Start with the fit samples. Keep supports and rotor brims off. If the petal tips lift, try a 2 mm outer brim. Check the preview and bed clearance before printing.
 4. [Watch the assembly](https://github.com/postmanpat-303/windcraft-plugin/releases/download/v2.4.1/full-assembly.mp4) or open the [illustrated guide](https://github.com/postmanpat-303/windcraft-plugin/blob/v2.4.1/ASSEMBLY.md). The optional 608 builds use a steel bolt or an experimental printed shaft. Check the [hardware list](https://github.com/postmanpat-303/windcraft-plugin/releases/download/v2.4.1/WindCraft-Sunflower-checklist.pdf) before choosing a build.
 
 [Optional Save As](https://github.com/postmanpat-303/windcraft-plugin/releases/download/kit-2.4.1/WindCraft-Save-As-2.4.1.zip) · [Offline Studio](https://github.com/postmanpat-303/windcraft-plugin/releases/download/v2.4.1/WindCraft-Studio.html) · [Source](https://github.com/postmanpat-303/windcraft-plugin/tree/59ad351f515f5e5b465d6d9b4aa88167c38f68eb) · [Build guide](https://github.com/postmanpat-303/windcraft-plugin/blob/v2.4.1/BUILDING.md) · [Issues](https://github.com/postmanpat-303/windcraft-plugin/issues) · [Checksums](https://github.com/postmanpat-303/windcraft-plugin/releases/download/v2.4.1/SHA256SUMS.txt) · [MIT](https://github.com/postmanpat-303/windcraft-plugin/blob/v2.4.1/LICENSE)
