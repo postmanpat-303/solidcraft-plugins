@@ -19,7 +19,9 @@
 | Use another slicer | The plugin has Bambu Lab, Creality, Anycubic, OrcaSlicer and Other options. Select your printer and material in the slicer. Studio also exports separate STLs and plates. |
 | Take everything offline | Extract the [complete kit](https://github.com/postmanpat-303/windcraft-plugin/releases/download/kit-2.4.1/WindCraft-Complete-Kit-2.4.1.zip) and open **Start here.html**. It includes a 3D assembly guide, printable checklist, captioned videos, examples and Studio. |
 
-**Working with a custom bracket?** Build the bracket first so WindCraft can add its mesh parts at the end of the timeline. You can update the recipe in place while those parts remain intact and last. If later features depend on them, use the recipe from **WindCraft report** in a new design. Export custom parts separately.
+**Working with a custom bracket?** Model it first and add the windmill last. In a test, switching a 20 mm pole to 28.4 mm kept the bracket intact. The six WindCraft plates contained only the windmill parts. Export your bracket separately.
+
+Keep the generated mesh parts intact at the end of the timeline. If you add later features or change the generated parts, WindCraft blocks both updates and plate export to protect your work. Copy the recipe from **WindCraft report** and use **Load recipe** in a fresh design.
 
 ## Build the double sunflower
 
