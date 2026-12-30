@@ -1,0 +1,31 @@
+# SolidCraft plugins
+
+A collection of tools by Del (postmanpat) for designing things to 3D print. Choose a project to see examples, installation instructions and all downloads.
+
+| [WindCraft](plugins/windcraft/README.md) | [Sign Maker](plugins/sign-maker/README.md) |
+| --- | --- |
+| [![Golden sunflower, loop spinner and rose](plugins/windcraft/windcraft.png)](plugins/windcraft/README.md) | [![Lettered signs, a keyring, a garden marker and a stamp](plugins/sign-maker/sign-maker.jpg)](plugins/sign-maker/README.md) |
+| **Kinetic art & garden** | **Signs & lettering** |
+| Pair two counter-rotating rotors, fit a pole and export the print plates. | Turn lettering into signs, keyrings, plant labels and stamps with editable colours and fixings. |
+| **[Plugin 2.4.1](https://github.com/postmanpat-303/windcraft-plugin/releases/download/v2.4.1/windcraft-2.4.1.zip)** · SolidCraft 0.78+ | **[Plugin 0.5.14](https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v0.5.14/sign-maker-0.5.14.zip)** · SolidCraft 0.74+ |
+| [Download Studio](https://github.com/postmanpat-303/windcraft-plugin/releases/download/v2.4.1/WindCraft-Studio.html) · [Assembly guide](https://github.com/postmanpat-303/windcraft-plugin/blob/v2.4.1/ASSEMBLY.md) | [Workshop](https://workshop.solidcraft.io/plugin/mrgreen/sign-maker) · [Examples](https://github.com/postmanpat-303/SignMaker-for-SolidCraft#readme) · [Guide](https://github.com/postmanpat-303/SignMaker-for-SolidCraft/blob/main/plugin/README.md) |
+
+*Both covers are AI illustrations. Open each project to see the actual models or interface.*
+
+## Get started
+
+1. Download the **plugin ZIP** for the tool you want. Leave the ZIP intact.
+2. In SolidCraft, go to **Preferences → Plugins → Install plugin**. Choose the file, check the permissions and confirm.
+3. For a windmill, open **Model → WindCraft**. For a sign, open **Sign Maker → Create Sign**.
+
+**Printing a windmill without SolidCraft?** [Download Studio](https://github.com/postmanpat-303/windcraft-plugin/releases/download/v2.4.1/WindCraft-Studio.html). Studio runs in your browser and saves Snapmaker U1 projects, individual plates and STLs. To edit a Studio design in SolidCraft, use **Copy code** in Studio and **Load recipe** in WindCraft.
+
+## Browse the collection
+
+- [WindCraft releases and files](plugins/windcraft/releases.md) include Studio, assembly videos, example 3MF projects and the optional Save As companion.
+- [Sign Maker releases and files](plugins/sign-maker/releases.md) group SolidCraft plugins separately from the original standalone application.
+- [Source and catalogue guide](CATALOGUE.md) explains how to clone both projects. [catalog.json](catalog.json) lists versions, file hashes, permissions and source commits.
+
+Install each plugin from its own release. This catalogue keeps the existing update addresses in place.
+
+Independent projects by [postmanpat-303](https://github.com/postmanpat-303) · [MIT licence](LICENSE) · [SolidCraft Workshop](https://workshop.solidcraft.io/)

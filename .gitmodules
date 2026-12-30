@@ -1,0 +1,8 @@
+[submodule "plugins/windcraft/source"]
+	path = plugins/windcraft/source
+	url = https://github.com/postmanpat-303/windcraft-plugin.git
+	branch = main
+[submodule "plugins/sign-maker/source"]
+	path = plugins/sign-maker/source
+	url = https://github.com/postmanpat-303/SignMaker-for-SolidCraft.git
+	branch = main

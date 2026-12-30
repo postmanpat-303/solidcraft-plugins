@@ -1,0 +1,83 @@
+{
+  "schema": 1,
+  "plugins": [
+    {
+      "id": "windcraft",
+      "name": "WindCraft",
+      "version": "2.4.1",
+      "summary": "Design 3D-printable windmills with counter-rotating blades, a printed axle or 608 bearings, custom pole mounts and ready-to-slice 3MF plates.",
+      "kind": "plugin",
+      "category": "generators",
+      "tags": [
+        "windmill",
+        "wind-spinner",
+        "kinetic-art",
+        "garden",
+        "sunflower",
+        "rotors",
+        "bearings",
+        "3d-printing",
+        "3mf",
+        "snapmaker"
+      ],
+      "licence": "MIT",
+      "min_app_version": "0.78.0",
+      "permissions": [
+        "commands:document",
+        "commands:storage",
+        "commands:timeline",
+        "commands:view",
+        "files:write"
+      ],
+      "section": "Kinetic art & garden",
+      "details": "plugins/windcraft/README.md",
+      "cover": "plugins/windcraft/windcraft.png",
+      "repository": "https://github.com/postmanpat-303/windcraft-plugin",
+      "source_commit": "59ad351f515f5e5b465d6d9b4aa88167c38f68eb",
+      "release": "https://github.com/postmanpat-303/windcraft-plugin/releases/tag/v2.4.1",
+      "package": "https://github.com/postmanpat-303/windcraft-plugin/releases/download/v2.4.1/windcraft-2.4.1.zip",
+      "sha256": "e92bee6abed9138e4de975677bfb45f4f9bb659a29599def9405761d8f60d8e6",
+      "workshop": null,
+      "studio_download": "https://github.com/postmanpat-303/windcraft-plugin/releases/download/v2.4.1/WindCraft-Studio.html",
+      "complete_kit": "https://github.com/postmanpat-303/windcraft-plugin/releases/download/kit-2.4.1/WindCraft-Complete-Kit-2.4.1.zip",
+      "optional_exporter": "https://github.com/postmanpat-303/windcraft-plugin/releases/download/kit-2.4.1/WindCraft-Save-As-2.4.1.zip",
+      "assembly": "https://github.com/postmanpat-303/windcraft-plugin/blob/v2.4.1/ASSEMBLY.md"
+    },
+    {
+      "id": "sign-maker",
+      "name": "Sign Maker",
+      "version": "0.5.14",
+      "summary": "Design signs, keyrings and garden markers with illustrated menus, colour swatches, curved lettering and reusable favourites.",
+      "kind": "plugin",
+      "category": "generators",
+      "tags": [
+        "signs",
+        "nameplates",
+        "door-signs",
+        "lettering",
+        "fonts",
+        "borders",
+        "3d-printing",
+        "multicolour",
+        "follow-text",
+        "magnets"
+      ],
+      "licence": "MIT",
+      "min_app_version": "0.74.0",
+      "permissions": [
+        "commands:sketch",
+        "commands:solid",
+        "commands:appearance"
+      ],
+      "section": "Signs & lettering",
+      "details": "plugins/sign-maker/README.md",
+      "cover": "plugins/sign-maker/sign-maker.jpg",
+      "repository": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft",
+      "source_commit": "8a51dc1dbc253e3dc8c592b47b83237326783399",
+      "release": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/tag/v0.5.14",
+      "package": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v0.5.14/sign-maker-0.5.14.zip",
+      "sha256": "71841e37dbc9ff07b945a0658b5d2a775bfadc632b068ba26d00cf97dde5cdc2",
+      "workshop": "https://workshop.solidcraft.io/plugin/mrgreen/sign-maker"
+    }
+  ]
+}

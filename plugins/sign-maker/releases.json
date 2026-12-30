@@ -1,0 +1,980 @@
+[
+  {
+    "tag": "v0.5.14",
+    "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/tag/v0.5.14",
+    "assets": [
+      {
+        "digest": "sha256:ca243a8f02827b536191df532c685842879fc27437571bae9545cd51eed049e8",
+        "name": "SHA256SUMS.txt",
+        "size": 185,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v0.5.14/SHA256SUMS.txt"
+      },
+      {
+        "digest": "sha256:0e24d2834ffd975af2ce88895c470ae98bf797a6c244ab1c267b86c757ccc691",
+        "name": "sign-maker-0.5.14-source.zip",
+        "size": 20213749,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v0.5.14/sign-maker-0.5.14-source.zip"
+      },
+      {
+        "digest": "sha256:71841e37dbc9ff07b945a0658b5d2a775bfadc632b068ba26d00cf97dde5cdc2",
+        "name": "sign-maker-0.5.14.zip",
+        "size": 378080,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v0.5.14/sign-maker-0.5.14.zip"
+      }
+    ]
+  },
+  {
+    "tag": "v0.5.12",
+    "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/tag/v0.5.12",
+    "assets": [
+      {
+        "digest": "sha256:7b3ab28ef32731b9505889f42a371f11a971da1c712101fba714ff336bd65bad",
+        "name": "SHA256SUMS.txt",
+        "size": 294,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v0.5.12/SHA256SUMS.txt"
+      },
+      {
+        "digest": "sha256:bb749558123021136a604b0f740251950552acacf591a109a0af80df766797ed",
+        "name": "sign-maker-0.5.12-source.zip",
+        "size": 13874286,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v0.5.12/sign-maker-0.5.12-source.zip"
+      },
+      {
+        "digest": "sha256:f1b6f01d6ef097f362b78cfdcc882f1c9c52ff17285056bef7623c051ae5df1e",
+        "name": "sign-maker-0.5.12.zip",
+        "size": 211468,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v0.5.12/sign-maker-0.5.12.zip"
+      },
+      {
+        "digest": "sha256:ffb93e949f1d1302ad0481badf5c10467d97b233fa9d5b9ed7a8a0dbea427691",
+        "name": "sign-maker-v0.5.3-rounded-tab-example.png",
+        "size": 181868,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v0.5.12/sign-maker-v0.5.3-rounded-tab-example.png"
+      }
+    ]
+  },
+  {
+    "tag": "v0.5.11",
+    "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/tag/v0.5.11",
+    "assets": [
+      {
+        "digest": "sha256:e909ace097bce32ef78fa5433de40167d55282068c20a4521a7e1d30e4239a01",
+        "name": "SHA256SUMS.txt",
+        "size": 294,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v0.5.11/SHA256SUMS.txt"
+      },
+      {
+        "digest": "sha256:f0a3e96d68bf806ff870ee8ca2494a17c56b1e04e3fb169d4e470a9a1ba6f529",
+        "name": "sign-maker-0.5.11-source.zip",
+        "size": 9545356,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v0.5.11/sign-maker-0.5.11-source.zip"
+      },
+      {
+        "digest": "sha256:a9ed6f718b0bd00d897b20cae2767b1dc897c0f1aa6dbccb1fe645255ac11514",
+        "name": "sign-maker-0.5.11.zip",
+        "size": 207865,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v0.5.11/sign-maker-0.5.11.zip"
+      },
+      {
+        "digest": "sha256:ffb93e949f1d1302ad0481badf5c10467d97b233fa9d5b9ed7a8a0dbea427691",
+        "name": "sign-maker-v0.5.3-rounded-tab-example.png",
+        "size": 181868,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v0.5.11/sign-maker-v0.5.3-rounded-tab-example.png"
+      }
+    ]
+  },
+  {
+    "tag": "v0.5.10",
+    "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/tag/v0.5.10",
+    "assets": [
+      {
+        "digest": "sha256:02def9c540e7b524c48f819a96fb493b284073d1886ec8fdfbbb5da7b1ba9e31",
+        "name": "SHA256SUMS.txt",
+        "size": 294,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v0.5.10/SHA256SUMS.txt"
+      },
+      {
+        "digest": "sha256:3293b9ad098f3ca6e83e9c53006f7e79b2767caaa68f9d74ba272ab9453446ec",
+        "name": "sign-maker-0.5.10-source.zip",
+        "size": 9536928,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v0.5.10/sign-maker-0.5.10-source.zip"
+      },
+      {
+        "digest": "sha256:dd5af6e1e1017e8913a1df0e7f60d56a5229edb2f2de0ad342061da2ed886fc0",
+        "name": "sign-maker-0.5.10.zip",
+        "size": 203217,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v0.5.10/sign-maker-0.5.10.zip"
+      },
+      {
+        "digest": "sha256:ffb93e949f1d1302ad0481badf5c10467d97b233fa9d5b9ed7a8a0dbea427691",
+        "name": "sign-maker-v0.5.3-rounded-tab-example.png",
+        "size": 181868,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v0.5.10/sign-maker-v0.5.3-rounded-tab-example.png"
+      }
+    ]
+  },
+  {
+    "tag": "v0.5.9",
+    "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/tag/v0.5.9",
+    "assets": [
+      {
+        "digest": "sha256:ccb5b2f340ce7bf4a6ec8b2d7c81f0b4f678c13b30e0150e23629f7b636ec6c7",
+        "name": "SHA256SUMS.txt",
+        "size": 292,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v0.5.9/SHA256SUMS.txt"
+      },
+      {
+        "digest": "sha256:96e12e3b1851f5f5edbca8986897cd0aed58908cba46f8221eefeefd6894b1d8",
+        "name": "sign-maker-0.5.9-source.zip",
+        "size": 9535371,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v0.5.9/sign-maker-0.5.9-source.zip"
+      },
+      {
+        "digest": "sha256:df029bcb6c168e95b1fbb8f55689593adf8be84fccbd7622d5e81bfe8a286c93",
+        "name": "sign-maker-0.5.9.zip",
+        "size": 202173,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v0.5.9/sign-maker-0.5.9.zip"
+      },
+      {
+        "digest": "sha256:ffb93e949f1d1302ad0481badf5c10467d97b233fa9d5b9ed7a8a0dbea427691",
+        "name": "sign-maker-v0.5.3-rounded-tab-example.png",
+        "size": 181868,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v0.5.9/sign-maker-v0.5.3-rounded-tab-example.png"
+      }
+    ]
+  },
+  {
+    "tag": "v0.5.7",
+    "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/tag/v0.5.7",
+    "assets": [
+      {
+        "digest": "sha256:fad609d32343cb6b39d5a115bbd692bbc39fe5f09b813d5a7e6aa018caeaf84c",
+        "name": "SHA256SUMS.txt",
+        "size": 292,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v0.5.7/SHA256SUMS.txt"
+      },
+      {
+        "digest": "sha256:3e060e5586eab839edef745615b1444b9831523f508ce7ff00bf33722ab8a71f",
+        "name": "sign-maker-0.5.7-source.zip",
+        "size": 9212421,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v0.5.7/sign-maker-0.5.7-source.zip"
+      },
+      {
+        "digest": "sha256:5029877ac6568efa37eb4c2db522fc9fe2fdb9eb73a145e95f085c259635f609",
+        "name": "sign-maker-0.5.7.zip",
+        "size": 192566,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v0.5.7/sign-maker-0.5.7.zip"
+      },
+      {
+        "digest": "sha256:ffb93e949f1d1302ad0481badf5c10467d97b233fa9d5b9ed7a8a0dbea427691",
+        "name": "sign-maker-v0.5.3-rounded-tab-example.png",
+        "size": 181868,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v0.5.7/sign-maker-v0.5.3-rounded-tab-example.png"
+      }
+    ]
+  },
+  {
+    "tag": "v0.5.6",
+    "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/tag/v0.5.6",
+    "assets": [
+      {
+        "digest": "sha256:fd07231e13b2d458681fa1695508ea77b44c97bcb23eff6e51e229928f1eb9ac",
+        "name": "SHA256SUMS.txt",
+        "size": 292,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v0.5.6/SHA256SUMS.txt"
+      },
+      {
+        "digest": "sha256:8882a42714b7b26fd9cb2d7f9c5d8daf5ec4a40bf8be556a3e0ce2e3e74e1544",
+        "name": "sign-maker-0.5.6-source.zip",
+        "size": 5909490,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v0.5.6/sign-maker-0.5.6-source.zip"
+      },
+      {
+        "digest": "sha256:d998ae613b984261122beadb1c4026db193cfdb06598e30d07d47929a0225f96",
+        "name": "sign-maker-0.5.6.zip",
+        "size": 186474,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v0.5.6/sign-maker-0.5.6.zip"
+      },
+      {
+        "digest": "sha256:ffb93e949f1d1302ad0481badf5c10467d97b233fa9d5b9ed7a8a0dbea427691",
+        "name": "sign-maker-v0.5.3-rounded-tab-example.png",
+        "size": 181868,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v0.5.6/sign-maker-v0.5.3-rounded-tab-example.png"
+      }
+    ]
+  },
+  {
+    "tag": "v0.5.5",
+    "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/tag/v0.5.5",
+    "assets": [
+      {
+        "digest": "sha256:fa1021e072a1fa388f2f7fc8e2bdb0b0fcbe6db4d0d21a486e356e2cd0a466b5",
+        "name": "SHA256SUMS.txt",
+        "size": 386,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v0.5.5/SHA256SUMS.txt"
+      },
+      {
+        "digest": "sha256:78f8113bfe33d71645c55eaea124ed6addf5064c204686eb6622d84e04c7b577",
+        "name": "sign-maker-0.5.5-source.zip",
+        "size": 5907906,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v0.5.5/sign-maker-0.5.5-source.zip"
+      },
+      {
+        "digest": "sha256:34d29e92b88f90ddeb345d832ee65ffed67bb3e7e7aade650cb838aa02afc072",
+        "name": "sign-maker-0.5.5.zip",
+        "size": 186683,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v0.5.5/sign-maker-0.5.5.zip"
+      },
+      {
+        "digest": "sha256:ffb93e949f1d1302ad0481badf5c10467d97b233fa9d5b9ed7a8a0dbea427691",
+        "name": "sign-maker-v0.5.3-rounded-tab-example.png",
+        "size": 181868,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v0.5.5/sign-maker-v0.5.3-rounded-tab-example.png"
+      },
+      {
+        "digest": "sha256:1a7683697199f7400ddfc2b5340d4fc62b71be878fe11b86fd7e03e4c3124b77",
+        "name": "sign-maker-v0.5.5-tabs.png",
+        "size": 404461,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v0.5.5/sign-maker-v0.5.5-tabs.png"
+      }
+    ]
+  },
+  {
+    "tag": "v0.5.4",
+    "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/tag/v0.5.4",
+    "assets": [
+      {
+        "digest": "sha256:d23e16212710d74d243f1fd2baa290d763c6b9dcb19d95c8cca6bae40a1c24cd",
+        "name": "SHA256SUMS.txt",
+        "size": 498,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v0.5.4/SHA256SUMS.txt"
+      },
+      {
+        "digest": "sha256:ce4c21315a2b7c6332d00dda3f9c49f6c24fee2aaf89f777ce26c8db7a7e538f",
+        "name": "sign-maker-0.5.4-source.zip",
+        "size": 63317,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v0.5.4/sign-maker-0.5.4-source.zip"
+      },
+      {
+        "digest": "sha256:e1de0cd50bbac5d7bb84881d201fc50c01b44f6b21deadd4896d9f0ff8d5ade1",
+        "name": "sign-maker-0.5.4.zip",
+        "size": 183799,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v0.5.4/sign-maker-0.5.4.zip"
+      },
+      {
+        "digest": "sha256:46c78da543dabf3c2e235257d538a56a16d52c7716fa852066f342a658d09acb",
+        "name": "sign-maker-v0.5.3-cover.png",
+        "size": 2175541,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v0.5.4/sign-maker-v0.5.3-cover.png"
+      },
+      {
+        "digest": "sha256:63e8e3c7ed888298c98c97c75807c798de2a0f3f4f80a2513e1f8ccd9c33d16f",
+        "name": "sign-maker-v0.5.3-magnet-pocket-section.png",
+        "size": 108708,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v0.5.4/sign-maker-v0.5.3-magnet-pocket-section.png"
+      },
+      {
+        "digest": "sha256:ffb93e949f1d1302ad0481badf5c10467d97b233fa9d5b9ed7a8a0dbea427691",
+        "name": "sign-maker-v0.5.3-rounded-tab-example.png",
+        "size": 181868,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v0.5.4/sign-maker-v0.5.3-rounded-tab-example.png"
+      }
+    ]
+  },
+  {
+    "tag": "v0.5.3",
+    "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/tag/v0.5.3",
+    "assets": [
+      {
+        "digest": "sha256:7cd8eaec5b118d167d83f8921d116111b848c05f51059b39119c93faf401002f",
+        "name": "SHA256SUMS.txt",
+        "size": 493,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v0.5.3/SHA256SUMS.txt"
+      },
+      {
+        "digest": "sha256:7f0455e74032e74c348dea977cc7b1d747d88022b479279e4b7354307444aeaf",
+        "name": "sign-maker-0.5.3-source.zip",
+        "size": 45919,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v0.5.3/sign-maker-0.5.3-source.zip"
+      },
+      {
+        "digest": "sha256:1dc022601e4ba3e998ff701cddffc17d9e9902218ac47e0dd664f31728ac487d",
+        "name": "sign-maker-0.5.3.zip",
+        "size": 180135,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v0.5.3/sign-maker-0.5.3.zip"
+      },
+      {
+        "digest": "sha256:46c78da543dabf3c2e235257d538a56a16d52c7716fa852066f342a658d09acb",
+        "name": "sign-maker-v0.5.3-cover.png",
+        "size": 2175541,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v0.5.3/sign-maker-v0.5.3-cover.png"
+      },
+      {
+        "digest": "sha256:63e8e3c7ed888298c98c97c75807c798de2a0f3f4f80a2513e1f8ccd9c33d16f",
+        "name": "sign-maker-v0.5.3-magnet-pocket-section.png",
+        "size": 108708,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v0.5.3/sign-maker-v0.5.3-magnet-pocket-section.png"
+      },
+      {
+        "digest": "sha256:ffb93e949f1d1302ad0481badf5c10467d97b233fa9d5b9ed7a8a0dbea427691",
+        "name": "sign-maker-v0.5.3-rounded-tab-example.png",
+        "size": 181868,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v0.5.3/sign-maker-v0.5.3-rounded-tab-example.png"
+      }
+    ]
+  },
+  {
+    "tag": "v0.5.1",
+    "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/tag/v0.5.1",
+    "assets": [
+      {
+        "digest": "sha256:5185cc7195359d8cc45d77aea0d5b2e0762f181670d37ef630d5b5d763800e34",
+        "name": "SHA256SUMS.txt",
+        "size": 376,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v0.5.1/SHA256SUMS.txt"
+      },
+      {
+        "digest": "sha256:c0c538e245ba5999d8cc0bcf69f9ec262c3658a4004152680e429992531e1824",
+        "name": "sign-maker-0.5.1-source.zip",
+        "size": 34370,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v0.5.1/sign-maker-0.5.1-source.zip"
+      },
+      {
+        "digest": "sha256:4911dbdfd4cc8f2db086a52d8e941f6be392ba9d0cd5965eaab4e8b3496b8a82",
+        "name": "sign-maker-0.5.1.zip",
+        "size": 156615,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v0.5.1/sign-maker-0.5.1.zip"
+      },
+      {
+        "digest": "sha256:c88a077419cb0f73674bdb1b93ca46a35ddd3c94015736b69864efca29e3fb07",
+        "name": "sign-maker-v0.5.1-mounting-tabs.png",
+        "size": 1462696,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v0.5.1/sign-maker-v0.5.1-mounting-tabs.png"
+      },
+      {
+        "digest": "sha256:3dfdd77ace02d28809d8e50f042c5bb6492fff5fa77da6b7c452ba791b8e4169",
+        "name": "SignMaker-0.5.1-setup-x64.exe",
+        "size": 18917893,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v0.5.1/SignMaker-0.5.1-setup-x64.exe"
+      },
+      {
+        "digest": "sha256:c917d999aa86d042fc0c398c26e532be91463fc5627c2cc0b2bff78ec3ef826b",
+        "name": "SignMaker-linux-x86_64.tar.gz",
+        "size": 33046358,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v0.5.1/SignMaker-linux-x86_64.tar.gz"
+      },
+      {
+        "digest": "sha256:d8034fd71dd432341bd694044b4b9d24be0fa0c067017a4efaba141e2760afe7",
+        "name": "SignMaker-macos-arm64.zip",
+        "size": 25371444,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v0.5.1/SignMaker-macos-arm64.zip"
+      },
+      {
+        "digest": "sha256:0eb57dfdabae004d782b5d16ab2d2d6275c43933be6c82de999d06a6600c2107",
+        "name": "SignMaker-windows-x64.zip",
+        "size": 27006127,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v0.5.1/SignMaker-windows-x64.zip"
+      }
+    ]
+  },
+  {
+    "tag": "v0.5.0",
+    "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/tag/v0.5.0",
+    "assets": [
+      {
+        "digest": "sha256:dadbf76a5146506723163e61465efc814b12ec5c40600b69a06f65732c06f756",
+        "name": "follow-text-cover.jpg",
+        "size": 165571,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v0.5.0/follow-text-cover.jpg"
+      },
+      {
+        "digest": "sha256:00cd64ed17b1fff62b8edcc8402964227f5a087b9592127b771aa649afd8ce44",
+        "name": "follow-text-failte.jpg",
+        "size": 130185,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v0.5.0/follow-text-failte.jpg"
+      },
+      {
+        "digest": "sha256:29bdfa630ad04c7c57d05f687dde631e51f54fdbd214122fefe450310af598de",
+        "name": "follow-text-gaming-room.jpg",
+        "size": 118794,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v0.5.0/follow-text-gaming-room.jpg"
+      },
+      {
+        "digest": "sha256:ab15f683a08c82130fb2f0edbdcce78d6e586dee8b9d50c059cc5d4108a85910",
+        "name": "follow-text-workshop.jpg",
+        "size": 124133,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v0.5.0/follow-text-workshop.jpg"
+      },
+      {
+        "digest": "sha256:d20f54a7a022c62a5d0f1216d65671a808baea94f5b30d4ce5c71fee3112a872",
+        "name": "sign-maker-0.5.0-source.zip",
+        "size": 31292,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v0.5.0/sign-maker-0.5.0-source.zip"
+      },
+      {
+        "digest": "sha256:8e0a35faf5b794b1b00a636ec30da7e996cb08687359b9500d4e304cf3014708",
+        "name": "sign-maker-0.5.0.zip",
+        "size": 150343,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v0.5.0/sign-maker-0.5.0.zip"
+      },
+      {
+        "digest": "sha256:47914e1c9ec6bd1d3b697c90e53ef6e03ec5127ad3ce5fc50992d15ebb28ef9b",
+        "name": "sign-maker-v0.5.0-cover.jpg",
+        "size": 345529,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v0.5.0/sign-maker-v0.5.0-cover.jpg"
+      }
+    ]
+  },
+  {
+    "tag": "v0.4.11",
+    "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/tag/v0.4.11",
+    "assets": [
+      {
+        "digest": "sha256:519134708cae681bdf4a1bc1e751fe814f9e5b6e823ac8fbe9e72a1ceb65615e",
+        "name": "sign-maker-0.4.11-source.zip",
+        "size": 21854,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v0.4.11/sign-maker-0.4.11-source.zip"
+      },
+      {
+        "digest": "sha256:c8c9a3304293d747abcc68888d418462904ded61563d16a300e63c0fc4767353",
+        "name": "sign-maker-0.4.11.zip",
+        "size": 63990,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v0.4.11/sign-maker-0.4.11.zip"
+      },
+      {
+        "digest": "sha256:8c9da00da082b6dd4a5e1f3a702974b4887e7bb370fd91019c4a9033e76845df",
+        "name": "sign-maker-workshop-cover.jpg",
+        "size": 262217,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v0.4.11/sign-maker-workshop-cover.jpg"
+      },
+      {
+        "digest": "sha256:5037a6341a802eb537347fa3568e651d258fe9c3c6941bd8464cfaac58162f94",
+        "name": "signmaker-showcase-v0.4.0.png",
+        "size": 70079,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v0.4.11/signmaker-showcase-v0.4.0.png"
+      }
+    ]
+  },
+  {
+    "tag": "plugin-v0.4.11",
+    "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/tag/plugin-v0.4.11",
+    "assets": [
+      {
+        "digest": "sha256:519134708cae681bdf4a1bc1e751fe814f9e5b6e823ac8fbe9e72a1ceb65615e",
+        "name": "sign-maker-0.4.11-source.zip",
+        "size": 21854,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/plugin-v0.4.11/sign-maker-0.4.11-source.zip"
+      },
+      {
+        "digest": "sha256:c8c9a3304293d747abcc68888d418462904ded61563d16a300e63c0fc4767353",
+        "name": "sign-maker-0.4.11.zip",
+        "size": 63990,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/plugin-v0.4.11/sign-maker-0.4.11.zip"
+      }
+    ]
+  },
+  {
+    "tag": "plugin-v0.4.10",
+    "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/tag/plugin-v0.4.10",
+    "assets": [
+      {
+        "digest": "sha256:3d9aa353b69d596833b22bc26d0290816535fb041028c3ddd41899f12b4c9e30",
+        "name": "sign-maker-0.4.10-source.zip",
+        "size": 21673,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/plugin-v0.4.10/sign-maker-0.4.10-source.zip"
+      },
+      {
+        "digest": "sha256:5e6dc5b54d40776691bae99eb33cf373383ba16214313aa5f19b5ff40293061c",
+        "name": "sign-maker-0.4.10.zip",
+        "size": 63971,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/plugin-v0.4.10/sign-maker-0.4.10.zip"
+      }
+    ]
+  },
+  {
+    "tag": "v1.1.7",
+    "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/tag/v1.1.7",
+    "assets": [
+      {
+        "digest": "sha256:ec08ff217ad735732c1b7898caa859074f2401a82476a3ef89615ff942a32eab",
+        "name": "SHA256SUMS.txt",
+        "size": 376,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v1.1.7/SHA256SUMS.txt"
+      },
+      {
+        "digest": "sha256:de47c5a2fd2e46a35413e8283b10de7ee3b6426e8f617677d9b05f486f42f06a",
+        "name": "SignMaker-1.1.7-setup-x64.exe",
+        "size": 18905215,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v1.1.7/SignMaker-1.1.7-setup-x64.exe"
+      },
+      {
+        "digest": "sha256:d7b76db231071a548f657abc28a0eecda4286e0d1c551254207db1ab6a488616",
+        "name": "SignMaker-linux-x86_64.tar.gz",
+        "size": 31810049,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v1.1.7/SignMaker-linux-x86_64.tar.gz"
+      },
+      {
+        "digest": "sha256:c3ac7049e786970e1a2c2fb2f74887e0c625c1dc7721e423477d89d7a6efed35",
+        "name": "SignMaker-macos-arm64.zip",
+        "size": 25349364,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v1.1.7/SignMaker-macos-arm64.zip"
+      },
+      {
+        "digest": "sha256:9db1505f34c56a3311416ed9d0f6882034b8b50183d583b2910ac7a5ffbd0fd9",
+        "name": "SignMaker-windows-x64.zip",
+        "size": 26988215,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v1.1.7/SignMaker-windows-x64.zip"
+      }
+    ]
+  },
+  {
+    "tag": "plugin-v0.4.9",
+    "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/tag/plugin-v0.4.9",
+    "assets": [
+      {
+        "digest": "sha256:8f490b47a15606f61ce89f1fe827c1f379e25489309835d5a8d037b7f68277db",
+        "name": "sign-maker-0.4.9-source.zip",
+        "size": 23878,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/plugin-v0.4.9/sign-maker-0.4.9-source.zip"
+      },
+      {
+        "digest": "sha256:4e1d1469ffc1c10f095ab25e758e4f1e32c791d84c8e3758b0e12b40c36f4e5f",
+        "name": "sign-maker-0.4.9.zip",
+        "size": 63918,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/plugin-v0.4.9/sign-maker-0.4.9.zip"
+      }
+    ]
+  },
+  {
+    "tag": "plugin-v0.4.8",
+    "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/tag/plugin-v0.4.8",
+    "assets": [
+      {
+        "digest": "sha256:4c27b3dd7d40bd124bfb977129dbcc9958673ae05dd4451e45c761ddbc4acd47",
+        "name": "sign-maker-0.4.8-source.zip",
+        "size": 23926,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/plugin-v0.4.8/sign-maker-0.4.8-source.zip"
+      },
+      {
+        "digest": "sha256:bf7b875a47e17668de82c9f2b600fa8b6b30238a9954069b0251ebffc5a97a09",
+        "name": "sign-maker-0.4.8.zip",
+        "size": 63916,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/plugin-v0.4.8/sign-maker-0.4.8.zip"
+      },
+      {
+        "digest": "sha256:b9586f389d0c00616f6d9f098b78dbc1092a4fe1740a10de763fc484ec9c0282",
+        "name": "Start-SolidCraft-with-Windows-fonts.cmd",
+        "size": 790,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/plugin-v0.4.8/Start-SolidCraft-with-Windows-fonts.cmd"
+      }
+    ]
+  },
+  {
+    "tag": "plugin-v0.4.4",
+    "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/tag/plugin-v0.4.4",
+    "assets": [
+      {
+        "digest": "sha256:f3b2b3974b75938ad7ad004aff4245b1bea0a50e33c254706960083faa01850a",
+        "name": "sign-maker-0.4.4-source.zip",
+        "size": 22982,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/plugin-v0.4.4/sign-maker-0.4.4-source.zip"
+      },
+      {
+        "digest": "sha256:f50bc6469dbe1a0bc2937bdb95cdae0ad7f2781fbfc39e1447d3fe4f0e32081a",
+        "name": "sign-maker-0.4.4.zip",
+        "size": 63865,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/plugin-v0.4.4/sign-maker-0.4.4.zip"
+      }
+    ]
+  },
+  {
+    "tag": "plugin-v0.4.1",
+    "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/tag/plugin-v0.4.1",
+    "assets": [
+      {
+        "digest": "sha256:4c241f3ed9ca7b1f74336c656979e1e134ea6bd1f9b4189fe3f2df7cee04da20",
+        "name": "sign-maker-0.4.1-source.zip",
+        "size": 22172,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/plugin-v0.4.1/sign-maker-0.4.1-source.zip"
+      },
+      {
+        "digest": "sha256:3e0229da1af343ccfbf3221d9f76c9facc364814e8b672a943690783b10466a2",
+        "name": "sign-maker-0.4.1.zip",
+        "size": 62558,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/plugin-v0.4.1/sign-maker-0.4.1.zip"
+      }
+    ]
+  },
+  {
+    "tag": "plugin-v0.4.0",
+    "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/tag/plugin-v0.4.0",
+    "assets": [
+      {
+        "digest": "sha256:8ad82648547d1edd95924f680e0eb4d7863d79947cf8293c07e269100c4fdded",
+        "name": "sign-maker-0.4.0-source.zip",
+        "size": 16412,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/plugin-v0.4.0/sign-maker-0.4.0-source.zip"
+      },
+      {
+        "digest": "sha256:ce1d1b4b16f7d8f3b0caa384d5fa012909fb0cebbf4924bb72638cc2816bf87a",
+        "name": "sign-maker-0.4.0.zip",
+        "size": 57716,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/plugin-v0.4.0/sign-maker-0.4.0.zip"
+      },
+      {
+        "digest": "sha256:5037a6341a802eb537347fa3568e651d258fe9c3c6941bd8464cfaac58162f94",
+        "name": "signmaker-showcase-v0.4.0.png",
+        "size": 70079,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/plugin-v0.4.0/signmaker-showcase-v0.4.0.png"
+      }
+    ]
+  },
+  {
+    "tag": "plugin-v0.3.3",
+    "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/tag/plugin-v0.3.3",
+    "assets": [
+      {
+        "digest": "sha256:392ca9ca80b6eb9c7f922297c7e2610ca35b30f231110d47b6718369a5803cb3",
+        "name": "example-svgs.zip",
+        "size": 2091,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/plugin-v0.3.3/example-svgs.zip"
+      },
+      {
+        "digest": "sha256:f4e016425da4633652dad7665e06b6b835a02260e636fcc7073808c4a7b6f820",
+        "name": "sign-maker-0.3.3-source.zip",
+        "size": 19124,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/plugin-v0.3.3/sign-maker-0.3.3-source.zip"
+      },
+      {
+        "digest": "sha256:fbfdb0d2980f3191f340c9ed1bb5ef1a5cb88ded0f631f06aa10856db50e23a8",
+        "name": "sign-maker-0.3.3.zip",
+        "size": 61809,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/plugin-v0.3.3/sign-maker-0.3.3.zip"
+      },
+      {
+        "digest": "sha256:e6fdc7690a5d891483af78c938eac2b50f9edb1722ce1d73e31529227235197e",
+        "name": "signmaker-showcase.png",
+        "size": 104067,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/plugin-v0.3.3/signmaker-showcase.png"
+      }
+    ]
+  },
+  {
+    "tag": "v1.1.6",
+    "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/tag/v1.1.6",
+    "assets": [
+      {
+        "digest": "sha256:fa15697197292e6be532b6c59cab5c192608f20f154028fb59140ab12a84fb9c",
+        "name": "SHA256SUMS.txt",
+        "size": 376,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v1.1.6/SHA256SUMS.txt"
+      },
+      {
+        "digest": "sha256:e7dbd6163ceed1f129d249552e6fbe33a943059b9d570806e5d9ebefb0d24e5d",
+        "name": "SignMaker-1.1.6-setup-x64.exe",
+        "size": 18893517,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v1.1.6/SignMaker-1.1.6-setup-x64.exe"
+      },
+      {
+        "digest": "sha256:2dbb295cc22264daed381fe7214bbfb8b2d1d256884ab6b0ced3d5d3e96eb0ca",
+        "name": "SignMaker-linux-x86_64.tar.gz",
+        "size": 31806712,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v1.1.6/SignMaker-linux-x86_64.tar.gz"
+      },
+      {
+        "digest": "sha256:b82e1b2dc9961f1af37d0e7a397d7708ae05f13f9b8dd405d1de201adef7bf4c",
+        "name": "SignMaker-macos-arm64.zip",
+        "size": 25340283,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v1.1.6/SignMaker-macos-arm64.zip"
+      },
+      {
+        "digest": "sha256:526dff472b62c9bb2872a4318699d11552bd907e6c28a73e6b916d0d57337b33",
+        "name": "SignMaker-windows-x64.zip",
+        "size": 26978163,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v1.1.6/SignMaker-windows-x64.zip"
+      }
+    ]
+  },
+  {
+    "tag": "v1.1.5",
+    "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/tag/v1.1.5",
+    "assets": [
+      {
+        "digest": "sha256:70c6d3e3f9d769bea0fe1f1daa4308ac22453379c7e13695e4c71666ca718ffd",
+        "name": "SHA256SUMS.txt",
+        "size": 376,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v1.1.5/SHA256SUMS.txt"
+      },
+      {
+        "digest": "sha256:591f1f7d28f700ecb7877fddd2003b2b5c0ddf5d171bd566835b0dc19a8a3bb9",
+        "name": "SignMaker-1.1.5-setup-x64.exe",
+        "size": 18833999,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v1.1.5/SignMaker-1.1.5-setup-x64.exe"
+      },
+      {
+        "digest": "sha256:4c90d4e8aa5bbd467c1e842e0e4278207a8d847828106cd64088bb7f15e71064",
+        "name": "SignMaker-linux-x86_64.tar.gz",
+        "size": 31750486,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v1.1.5/SignMaker-linux-x86_64.tar.gz"
+      },
+      {
+        "digest": "sha256:d8e91b3b40c8944306a5a87012037eef4f27e5ddca2ca63117b9a01f1e22bf31",
+        "name": "SignMaker-macos-arm64.zip",
+        "size": 25283608,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v1.1.5/SignMaker-macos-arm64.zip"
+      },
+      {
+        "digest": "sha256:d89540a52275f3b6fc581f2987101cf7c16286e65d852201d50d886403d37ecf",
+        "name": "SignMaker-windows-x64.zip",
+        "size": 26919850,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v1.1.5/SignMaker-windows-x64.zip"
+      }
+    ]
+  },
+  {
+    "tag": "v1.1.4",
+    "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/tag/v1.1.4",
+    "assets": [
+      {
+        "digest": "sha256:a6d635e637c2ee54cf75a0e46630dec29b1a2c1b85eac5420f8fe05db43b7009",
+        "name": "SHA256SUMS.txt",
+        "size": 376,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v1.1.4/SHA256SUMS.txt"
+      },
+      {
+        "digest": "sha256:d9770c7282de99934d0adf8f333f599e62c08e12e00620cd507834dbcdf52b77",
+        "name": "SignMaker-1.1.4-setup-x64.exe",
+        "size": 18829729,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v1.1.4/SignMaker-1.1.4-setup-x64.exe"
+      },
+      {
+        "digest": "sha256:80bbbfe138dc09acec8ecb308932fe6336340a13da49f3ea61db2477ac2c1991",
+        "name": "SignMaker-linux-x86_64.tar.gz",
+        "size": 31743650,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v1.1.4/SignMaker-linux-x86_64.tar.gz"
+      },
+      {
+        "digest": "sha256:6b0e5d87018d5434f47df417913dbcf18f0ec5d7c190f115182d9de513d21d74",
+        "name": "SignMaker-macos-arm64.zip",
+        "size": 25276809,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v1.1.4/SignMaker-macos-arm64.zip"
+      },
+      {
+        "digest": "sha256:27404325fce234401aec6bf8d4ec1df6bedbf4a6dd2fbfd4621ca635a03744af",
+        "name": "SignMaker-windows-x64.zip",
+        "size": 26914989,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v1.1.4/SignMaker-windows-x64.zip"
+      }
+    ]
+  },
+  {
+    "tag": "v1.1.3",
+    "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/tag/v1.1.3",
+    "assets": [
+      {
+        "digest": "sha256:3b500721e359b29f03a7cd4cd1893f08bf53b990a9c77f85c303bb5772d48b1d",
+        "name": "SHA256SUMS.txt",
+        "size": 376,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v1.1.3/SHA256SUMS.txt"
+      },
+      {
+        "digest": "sha256:e5107906319ee2a5d07e0840b6a618bb98f5c5690d20efb76e435445eae70a9a",
+        "name": "SignMaker-1.1.3-setup-x64.exe",
+        "size": 18826514,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v1.1.3/SignMaker-1.1.3-setup-x64.exe"
+      },
+      {
+        "digest": "sha256:90413f69d0e07cdca571f3025b75eb27d16ea4e088cef7cff5c3db4dbec92a06",
+        "name": "SignMaker-linux-x86_64.tar.gz",
+        "size": 31742184,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v1.1.3/SignMaker-linux-x86_64.tar.gz"
+      },
+      {
+        "digest": "sha256:8c65c776531b758565b9ff3c21985dc8f4aaf3d09748a192d1eb1573cf09428a",
+        "name": "SignMaker-macos-arm64.zip",
+        "size": 25273857,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v1.1.3/SignMaker-macos-arm64.zip"
+      },
+      {
+        "digest": "sha256:42c5ea7b47af94b01ffb605384d152e31a1cef00e00362f7e47b32da5c09675d",
+        "name": "SignMaker-windows-x64.zip",
+        "size": 26914658,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v1.1.3/SignMaker-windows-x64.zip"
+      }
+    ]
+  },
+  {
+    "tag": "v1.1.2",
+    "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/tag/v1.1.2",
+    "assets": [
+      {
+        "digest": "sha256:593f8fd726884600613a58233f981d0f0ce24c4fa951350259df532d21729a27",
+        "name": "SHA256SUMS.txt",
+        "size": 376,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v1.1.2/SHA256SUMS.txt"
+      },
+      {
+        "digest": "sha256:e17ed4e30700c56883dfa8f8c6aef6eede3d0846187dc7d4ad8655b1f4af7688",
+        "name": "SignMaker-1.1.2-setup-x64.exe",
+        "size": 18819904,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v1.1.2/SignMaker-1.1.2-setup-x64.exe"
+      },
+      {
+        "digest": "sha256:998bd3bda1bec4989a09ceb6ae6f5a8b2c38c45d3f2f6d3c1cd6e3a3d2dea7e0",
+        "name": "SignMaker-linux-x86_64.tar.gz",
+        "size": 31737935,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v1.1.2/SignMaker-linux-x86_64.tar.gz"
+      },
+      {
+        "digest": "sha256:b83c2dbbae620519b47896fe2ff411313126806480e293ab4d3729639b3a6717",
+        "name": "SignMaker-macos-arm64.zip",
+        "size": 25272042,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v1.1.2/SignMaker-macos-arm64.zip"
+      },
+      {
+        "digest": "sha256:579df0d9214ef520ae61ada4e56e196d035c706d80b9ec8f62ef2c755aac6033",
+        "name": "SignMaker-windows-x64.zip",
+        "size": 26908257,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v1.1.2/SignMaker-windows-x64.zip"
+      }
+    ]
+  },
+  {
+    "tag": "v1.1.1",
+    "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/tag/v1.1.1",
+    "assets": [
+      {
+        "digest": "sha256:1c1c76a0886cb1f5dfe8213a01832a837bd35ac31df35ffbc1b78360d1c36870",
+        "name": "SHA256SUMS.txt",
+        "size": 376,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v1.1.1/SHA256SUMS.txt"
+      },
+      {
+        "digest": "sha256:877238be62308100fc2a61a631ed218e41c41ca13416d66a2aa6c321c7cd67ed",
+        "name": "SignMaker-1.1.1-setup-x64.exe",
+        "size": 18814414,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v1.1.1/SignMaker-1.1.1-setup-x64.exe"
+      },
+      {
+        "digest": "sha256:0673019afa2be38363646406589f5c7f49937e0103d8f4b5ac8bf7ce114db3b9",
+        "name": "SignMaker-linux-x86_64.tar.gz",
+        "size": 31726694,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v1.1.1/SignMaker-linux-x86_64.tar.gz"
+      },
+      {
+        "digest": "sha256:ecd707496646b447505d3012406b08c1ad71a1dfe9a6ce81c8314ee1e70c6447",
+        "name": "SignMaker-macos-arm64.zip",
+        "size": 25262344,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v1.1.1/SignMaker-macos-arm64.zip"
+      },
+      {
+        "digest": "sha256:d2e0d81360803a70d5eeea5019459b4cb59d3a46e59d00f43f8294072ad1e352",
+        "name": "SignMaker-windows-x64.zip",
+        "size": 26897318,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v1.1.1/SignMaker-windows-x64.zip"
+      }
+    ]
+  },
+  {
+    "tag": "v1.1.0",
+    "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/tag/v1.1.0",
+    "assets": [
+      {
+        "digest": "sha256:8cbaddea98e477a0945a89cad8f1a302ac34f5720f446e3ae3fca84d13bef168",
+        "name": "SHA256SUMS.txt",
+        "size": 376,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v1.1.0/SHA256SUMS.txt"
+      },
+      {
+        "digest": "sha256:c806e141d98f31425484eeb2f32f246a8b9acdd6ca4ed3eae04af7ea90507edb",
+        "name": "SignMaker-1.1.0-setup-x64.exe",
+        "size": 18808655,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v1.1.0/SignMaker-1.1.0-setup-x64.exe"
+      },
+      {
+        "digest": "sha256:665787bbf3aada71e94dfa333c77af67c3b22ae48a7086845dfcc192a5b7ca28",
+        "name": "SignMaker-linux-x86_64.tar.gz",
+        "size": 31719896,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v1.1.0/SignMaker-linux-x86_64.tar.gz"
+      },
+      {
+        "digest": "sha256:f3c7153eadeea2362d5775d32e898ec1f594a69894650fe77ce06a8c34a9d898",
+        "name": "SignMaker-macos-arm64.zip",
+        "size": 25259800,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v1.1.0/SignMaker-macos-arm64.zip"
+      },
+      {
+        "digest": "sha256:50b3d63e2fe3fc725a216e4afaaa582e7777eb9ad40364d49c59b0a2697b089f",
+        "name": "SignMaker-windows-x64.zip",
+        "size": 26895939,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v1.1.0/SignMaker-windows-x64.zip"
+      }
+    ]
+  },
+  {
+    "tag": "v1.0.1",
+    "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/tag/v1.0.1",
+    "assets": [
+      {
+        "digest": "sha256:5d00ccc5f10ec8188cf4d55d5c799fc86ba89ba244b1efd409b0c9e73e1a9039",
+        "name": "SHA256SUMS.txt",
+        "size": 376,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v1.0.1/SHA256SUMS.txt"
+      },
+      {
+        "digest": "sha256:38f7ea05975584420e75e3e338e173010bff47e4fd176e53fd178b232afa0678",
+        "name": "SignMaker-1.0.1-setup-x64.exe",
+        "size": 18734888,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v1.0.1/SignMaker-1.0.1-setup-x64.exe"
+      },
+      {
+        "digest": "sha256:16d017546fa4bbbb18daed75b15fa3f9b95ab0cae427670069086f2f719cf037",
+        "name": "SignMaker-linux-x86_64.tar.gz",
+        "size": 31648232,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v1.0.1/SignMaker-linux-x86_64.tar.gz"
+      },
+      {
+        "digest": "sha256:1e8344f23d72792b17f777655fea9226e49fb128c5d85321ac7dbd85671c8ee3",
+        "name": "SignMaker-macos-arm64.zip",
+        "size": 25177614,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v1.0.1/SignMaker-macos-arm64.zip"
+      },
+      {
+        "digest": "sha256:aa6736892047d2f77f9c90bec6f3c9cb1cbbbd0fae7f2abd5c264a2bf52e1693",
+        "name": "SignMaker-windows-x64.zip",
+        "size": 26818662,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v1.0.1/SignMaker-windows-x64.zip"
+      }
+    ]
+  },
+  {
+    "tag": "v1.0.0",
+    "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/tag/v1.0.0",
+    "assets": [
+      {
+        "digest": "sha256:ef8a5699cc4d2f6f3f8d90f00df00960403bb373d1afa5590f8c67509f4c7dda",
+        "name": "SHA256SUMS.txt",
+        "size": 280,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v1.0.0/SHA256SUMS.txt"
+      },
+      {
+        "digest": "sha256:c9e8a09948d46817e833318a5ca261da8038030be42e031e6999f4d09089687b",
+        "name": "SignMaker-linux-x86_64.tar.gz",
+        "size": 31597655,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v1.0.0/SignMaker-linux-x86_64.tar.gz"
+      },
+      {
+        "digest": "sha256:11d55f32c2d2852723b3f529e4d4a748a018dd89bf194db33b9eaef45a76a8a6",
+        "name": "SignMaker-macos-arm64.zip",
+        "size": 25128792,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v1.0.0/SignMaker-macos-arm64.zip"
+      },
+      {
+        "digest": "sha256:7fecd66804357b81faa4b3e7291f5de0ff4ef1ad089c0ea01863eaf4d715ec58",
+        "name": "SignMaker-windows-x64.zip",
+        "size": 26717284,
+        "url": "https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/download/v1.0.0/SignMaker-windows-x64.zip"
+      }
+    ]
+  }
+]
