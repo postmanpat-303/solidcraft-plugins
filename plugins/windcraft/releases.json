@@ -1,5 +1,131 @@
 [
   {
+    "tag": "v2.5.0",
+    "url": "https://github.com/postmanpat-303/windcraft-plugin/releases/tag/v2.5.0",
+    "assets": [
+      {
+        "url": "https://github.com/postmanpat-303/windcraft-plugin/releases/download/v2.5.0/full-assembly.mp4",
+        "digest": "sha256:ae692be0cc169deb79f97d179e3546af9509e1e2bfa8d82c25b1c3945eee1c25",
+        "size": 33526595,
+        "name": "full-assembly.mp4"
+      },
+      {
+        "url": "https://github.com/postmanpat-303/windcraft-plugin/releases/download/v2.5.0/printed-608-shaft-test-u1.3mf",
+        "digest": "sha256:028433dbb301a60df50f23a255a2ee0c32f646777b9c6597a5e4bd7a74e7c97a",
+        "size": 22735,
+        "name": "printed-608-shaft-test-u1.3mf"
+      },
+      {
+        "url": "https://github.com/postmanpat-303/windcraft-plugin/releases/download/v2.5.0/printed-608-shaft-u1.3mf",
+        "digest": "sha256:ac7c9fb1ce7894375c44d435c091207488b2482567d9270bfa77039517170ee5",
+        "size": 466560,
+        "name": "printed-608-shaft-u1.3mf"
+      },
+      {
+        "url": "https://github.com/postmanpat-303/windcraft-plugin/releases/download/v2.5.0/printed-608-shaft.mp4",
+        "digest": "sha256:1c97653f40a576ac0fefc58aa93aff2f654136025d895f5f7929a1d6bb7fb874",
+        "size": 21951684,
+        "name": "printed-608-shaft.mp4"
+      },
+      {
+        "url": "https://github.com/postmanpat-303/windcraft-plugin/releases/download/v2.5.0/printed-axle-fit-check-u1.3mf",
+        "digest": "sha256:0f65cd27bfe371ee67ab698dc0cda869b6879ee2ce2bb5209ef293433a9ca08d",
+        "size": 54399,
+        "name": "printed-axle-fit-check-u1.3mf"
+      },
+      {
+        "url": "https://github.com/postmanpat-303/windcraft-plugin/releases/download/v2.5.0/printed-axle-u1.3mf",
+        "digest": "sha256:11d76bd56910b6a11971d790dc3f4015f5a7b1bff8717987b469fa506b920cc8",
+        "size": 432963,
+        "name": "printed-axle-u1.3mf"
+      },
+      {
+        "url": "https://github.com/postmanpat-303/windcraft-plugin/releases/download/v2.5.0/printed-axle.mp4",
+        "digest": "sha256:fca082f4c5f6ff03dcace02e7cbfc5e45954907ee17c973c36430b9c2875d17e",
+        "size": 19874602,
+        "name": "printed-axle.mp4"
+      },
+      {
+        "url": "https://github.com/postmanpat-303/windcraft-plugin/releases/download/v2.5.0/SHA256SUMS.txt",
+        "digest": "sha256:529d67d0b99efbfa40179895853fca27dcc24eb4fbf41ab9cdbf240224fef9b8",
+        "size": 1327,
+        "name": "SHA256SUMS.txt"
+      },
+      {
+        "url": "https://github.com/postmanpat-303/windcraft-plugin/releases/download/v2.5.0/steel-bolt-u1.3mf",
+        "digest": "sha256:46d4831518e4bd3fb0455d4a748a65684086d5f7e8610882e9de9bd62aa90fd1",
+        "size": 456291,
+        "name": "steel-bolt-u1.3mf"
+      },
+      {
+        "url": "https://github.com/postmanpat-303/windcraft-plugin/releases/download/v2.5.0/steel-bolt.mp4",
+        "digest": "sha256:fe1d1b58205ae71ffaea5bca7c69dec5b0e3c111755a6f914700b116e9c02336",
+        "size": 23922779,
+        "name": "steel-bolt.mp4"
+      },
+      {
+        "url": "https://github.com/postmanpat-303/windcraft-plugin/releases/download/v2.5.0/tail-and-pole.mp4",
+        "digest": "sha256:c3c25c730db8dff8b4a917173c4e05833018d8da203ca7d174cad3dd28a495c6",
+        "size": 13650790,
+        "name": "tail-and-pole.mp4"
+      },
+      {
+        "url": "https://github.com/postmanpat-303/windcraft-plugin/releases/download/v2.5.0/Third-party-notices.txt",
+        "digest": "sha256:d2f1cd2e49613fd17e1ee07a70bea2b50442de7387b9a47917a3ffa92b3043f9",
+        "size": 40370,
+        "name": "Third-party-notices.txt"
+      },
+      {
+        "url": "https://github.com/postmanpat-303/windcraft-plugin/releases/download/v2.5.0/windcraft-2.5.0.zip",
+        "digest": "sha256:f86c68d42eb4d2f3ebe971e4a69ff8543be3cc9f9135142faf45c6cb7521e81d",
+        "size": 1686554,
+        "name": "windcraft-2.5.0.zip"
+      },
+      {
+        "url": "https://github.com/postmanpat-303/windcraft-plugin/releases/download/v2.5.0/WindCraft-Assembly.html",
+        "digest": "sha256:8be282743f18a9545b9b91ec7d5837779ba803eb894511df59a2ee1a4e37410e",
+        "size": 1385071,
+        "name": "WindCraft-Assembly.html"
+      },
+      {
+        "url": "https://github.com/postmanpat-303/windcraft-plugin/releases/download/v2.5.0/WindCraft-Studio.html",
+        "digest": "sha256:fc3ae1867c48e5f5c6a7d859c4e0ee17eb3926355ad43b1f61b71d7d22ceb1a8",
+        "size": 1744145,
+        "name": "WindCraft-Studio.html"
+      },
+      {
+        "url": "https://github.com/postmanpat-303/windcraft-plugin/releases/download/v2.5.0/WindCraft-Sunflower-checklist.pdf",
+        "digest": "sha256:b2a1418c6c97ce9954ddea5ee048432ee10c88d41d55f633c04fcf89e2135e97",
+        "size": 631007,
+        "name": "WindCraft-Sunflower-checklist.pdf"
+      }
+    ]
+  },
+  {
+    "tag": "kit-2.5.0",
+    "url": "https://github.com/postmanpat-303/windcraft-plugin/releases/tag/kit-2.5.0",
+    "assets": [
+      {
+        "url": "https://github.com/postmanpat-303/windcraft-plugin/releases/download/kit-2.5.0/SHA256SUMS.txt",
+        "digest": "sha256:ba966e2bcf9cb0f6c852a749df821fa45e084deaf89e3ce98a5a105f6ae84b9f",
+        "size": 193,
+        "name": "SHA256SUMS.txt"
+      },
+      {
+        "url": "https://github.com/postmanpat-303/windcraft-plugin/releases/download/kit-2.5.0/WindCraft-Complete-Kit-2.5.0.zip",
+        "digest": "sha256:830c99e3cd3f0b1885d9bcae66d09c10fbc517c1c6d0087ea2a7cf2c2027eca7",
+        "size": 225535767,
+        "name": "WindCraft-Complete-Kit-2.5.0.zip"
+      },
+      {
+        "url": "https://github.com/postmanpat-303/windcraft-plugin/releases/download/kit-2.5.0/WindCraft-Save-As-2.5.0.zip",
+        "digest": "sha256:2408b41064a84666a8cb3731a76fffe52ff5412a07b20295c8d961cb00122153",
+        "size": 312806,
+        "name": "WindCraft-Save-As-2.5.0.zip"
+      }
+    ]
+  },
+  {
     "tag": "v2.4.2",
     "url": "https://github.com/postmanpat-303/windcraft-plugin/releases/tag/v2.4.2",
     "assets": [
