@@ -6,7 +6,7 @@ Each plugin folder contains its guide, release inventory and a Git submodule nam
 
 | Folder | Source | Current download |
 | --- | --- | --- |
-| `plugins/windcraft` | [WindCraft](https://github.com/postmanpat-303/windcraft-plugin/tree/9d807f987103da6cec7c1889102e0f626718b593) | [v2.6.0](https://github.com/postmanpat-303/windcraft-plugin/releases/tag/v2.6.0) |
+| `plugins/windcraft` | [WindCraft](https://github.com/postmanpat-303/windcraft-plugin/tree/add84991d96e2f73c741922163c46968d580d862) | [v2.7.0](https://github.com/postmanpat-303/windcraft-plugin/releases/tag/v2.7.0) |
 | `plugins/sign-maker` | [Sign Maker](https://github.com/postmanpat-303/SignMaker-for-SolidCraft/tree/8a51dc1dbc253e3dc8c592b47b83237326783399) | [v0.5.14](https://github.com/postmanpat-303/SignMaker-for-SolidCraft/releases/tag/v0.5.14) |
 
 ## Clone the catalogue and both sources
@@ -23,7 +23,7 @@ Find the plugin’s `sha256` in [catalog.json](catalog.json) or compare the down
 
 On Windows, with PowerShell in your download directory, run the command for your ZIP.
 
-    Get-FileHash -Algorithm SHA256 .\windcraft-2.6.0.zip
+    Get-FileHash -Algorithm SHA256 .\windcraft-2.7.0.zip
     Get-FileHash -Algorithm SHA256 .\sign-maker-0.5.14.zip
 
 ## Maintain the collection
