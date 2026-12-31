@@ -4,8 +4,8 @@
     {
       "id": "windcraft",
       "name": "WindCraft",
-      "version": "2.5.1",
-      "summary": "Design printable windmills with counter-rotating blades, a printed axle or 608 bearings. Create and share tail vanes or export 3MF plates.",
+      "version": "2.6.0",
+      "summary": "Design printable windmills with one or two rotors. Add leaf veins, export a hand-drawn tail and prepare a Workshop post.",
       "kind": "plugin",
       "category": "generators",
       "tags": [
@@ -23,7 +23,9 @@
       "licence": "MIT",
       "min_app_version": "0.78.0",
       "permissions": [
+        "commands:appearance",
         "commands:document",
+        "commands:model",
         "commands:storage",
         "commands:timeline",
         "commands:view",
@@ -33,17 +35,17 @@
       "details": "plugins/windcraft/README.md",
       "cover": "plugins/windcraft/windcraft.png",
       "repository": "https://github.com/postmanpat-303/windcraft-plugin",
-      "source_commit": "350fa6a17a58835c9849fee1e334f242b04dd5de",
-      "release": "https://github.com/postmanpat-303/windcraft-plugin/releases/tag/v2.5.1",
-      "package": "https://github.com/postmanpat-303/windcraft-plugin/releases/download/v2.5.1/windcraft-2.5.1.zip",
-      "sha256": "a0d1b1221846052f5840b0453326ac8f3bc24edadc1ce18996206f75dec9f3a8",
+      "source_commit": "9d807f987103da6cec7c1889102e0f626718b593",
+      "release": "https://github.com/postmanpat-303/windcraft-plugin/releases/tag/v2.6.0",
+      "package": "https://github.com/postmanpat-303/windcraft-plugin/releases/download/v2.6.0/windcraft-2.6.0.zip",
+      "sha256": "ac548cd6eb5259241daecacf144a9b5d4a8d4cfac0fa506118a31875a47df4e3",
       "workshop": "https://workshop.solidcraft.io/plugin/mrgreen/windcraft",
-      "studio_download": "https://github.com/postmanpat-303/windcraft-plugin/releases/download/v2.5.1/WindCraft-Studio.html",
-      "complete_kit": "https://github.com/postmanpat-303/windcraft-plugin/releases/download/kit-2.5.1/WindCraft-Complete-Kit-2.5.1.zip",
-      "optional_exporter": "https://github.com/postmanpat-303/windcraft-plugin/releases/download/kit-2.5.1/WindCraft-Save-As-2.5.1.zip",
-      "assembly": "https://github.com/postmanpat-303/windcraft-plugin/blob/v2.5.1/ASSEMBLY.md",
+      "studio_download": "https://github.com/postmanpat-303/windcraft-plugin/releases/download/v2.6.0/WindCraft-Studio.html",
+      "complete_kit": "https://github.com/postmanpat-303/windcraft-plugin/releases/download/kit-2.6.0/WindCraft-Complete-Kit-2.6.0.zip",
+      "optional_exporter": "https://github.com/postmanpat-303/windcraft-plugin/releases/download/kit-2.6.0/WindCraft-Save-As-2.6.0.zip",
+      "assembly": "https://github.com/postmanpat-303/windcraft-plugin/blob/v2.6.0/ASSEMBLY.md",
       "assembly_player": "https://postmanpat-303.github.io/windcraft-plugin/",
-      "vanes": "https://github.com/postmanpat-303/windcraft-plugin/tree/v2.5.1/examples/vanes"
+      "vanes": "https://github.com/postmanpat-303/windcraft-plugin/tree/v2.6.0/examples/vanes"
     },
     {
       "id": "sign-maker",
